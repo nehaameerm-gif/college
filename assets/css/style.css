@@ -1,0 +1,513 @@
+body,
+html {
+    height: 100%;
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+}
+.mainhead {
+    display: flex;
+    justify-content: space-between;
+    padding: 2px 25px;
+}
+.mainhead .lists {
+    list-style: none;
+    gap: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.lists a {
+    text-decoration: none;
+    color:#0b2545;
+}
+.logo h1{
+    width: 234px;
+    /* padding-left: 200px; */
+    color: #0b2545;
+}
+header {
+    background-color: white;
+}
+.headlists a {
+    text-decoration: none;
+    color:aliceblue
+}
+.headlists {
+    list-style: none;
+    gap: 224px;
+    padding-left: 111px;
+    display: flex;
+    align-items: center;
+    height: 56px;
+    background-color :#0b2545;
+}
+
+footer {
+    color: white;
+    background-color:#0b2545;
+    
+
+}
+
+.mainfoot {
+    display: flex;
+    ;
+
+}
+
+.foot2 {
+    list-style: none;
+}
+
+.subfooter a {
+    text-decoration: none;
+    color: white;
+}
+
+.subfooter {
+    list-style: none;
+}
+
+.footcommon {
+    border-right: solid 1px #f6f2f2;
+    padding: 0px 42px;
+    width: 33%;
+}
+
+.footcommon:last-child {
+    border-right: none;
+}
+
+.footlast {
+
+    text-align: center;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+.about {
+    padding: 60px 8%;
+    background: white;
+}
+
+.about h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #0b2545;
+    letter-spacing: 2px;
+}
+
+.abt1 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* .abt2 {
+    flex-direction: row-reverse;
+} */
+
+.content {
+    flex: 1;
+}
+
+.content h2 {
+    color: #0b2545;
+    margin-bottom: 15px;
+}
+
+.content h3 {
+    margin-top: 20px;
+    color: #333;
+}
+
+.content p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.motto {
+    background: #eef2f7;
+    padding: 12px;
+    border-left: 4px solid #0b2545;
+    margin-bottom: 15px;
+}
+
+.image {
+    flex: 1;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.abt3{
+    background: #0b2545;
+    padding: 30px;
+    color: white;
+    border-radius: 10px;
+}
+
+.abt3 h2 {
+    color: white;
+}
+
+.abt3 p {
+    color: #e0e0e0;
+}
+.gallery {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.gallery h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery-images img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+table{
+    text-align: center;
+    margin-bottom: 190px;
+    border: 1px solid black;
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+td {
+    padding: 10px;
+    border: solid 1px;
+}
+th{
+    border: solid 1px;
+    background: #2c7bef;
+    color: white;
+    font-style: inherit;
+}
+h2{
+    text-align: center;
+    
+}
+.log{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 266px;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+body.login{
+background-image: url("../images/loginpage.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.username {
+    color: white;
+    font-style: inherit;
+    font-size: 17px;
+}
+.password {
+    color: white;
+    font-style: inherit;
+    font-size: 17px;
+}
+.sbmtbtn button {
+    font-style: inherit;
+    width: 100px;
+    height: 26px;
+    color: white;
+    background-color: #0087fd;
+    cursor: pointer;
+}
+.form h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color:#1d2d5b;
+}
+.form {
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.form .subform {
+    width: 500px;
+    padding: 8px;
+    border-radius: 5px;
+    outline: none;
+    background: white;
+    padding: 22px;
+}
+
+.subform input {
+    width: 95%;
+    min-height: 40px;
+ 
+}
+.form label{
+    display: block;
+    margin: 10px 0 5px;
+}
+input#description{
+   height: 80px;
+}
+.formbtn input{
+    background-color: #1d4ed8;
+    color: white;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+    width: 137px;
+}
+.formbtn input:hover{
+    background: #163aa5;
+}
+.addmrksfrm{
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+select{
+   width: 500px;
+    padding: 19px;
+    border-radius: 5px;
+    outline: none;
+    background: #bfc9ff;
+    padding: 9px;
+}
+.addsub input{
+     background-color: #1d4ed8;
+    color: white;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+    width: 137px;
+}
+.addsub input:hover{
+    background: #163aa5;
+}
+.container {
+    width: 95%;
+    margin: auto;
+    margin-top: 40px;
+}
+.container table{
+    border: 1px solid black;
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+.edit button{
+    background: #a0112e;
+    color: white;
+}
+.delete button{
+    background: #1d2d5b ;
+    color: white;
+}
+.edit button:hover{
+    background: #4d0110;
+}
+.delete button:hover{
+    background: #041958;
+}
+.edbtn{
+        cursor: pointer;
+    padding:6px 12px;
+    border: none;
+    border-radius: 4px;
+    display: flex;
+    gap: 10px;
+}
+.container table th,table td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+.container table th{
+    background: #2c7bef;
+    color: white;
+}
+.container h2{
+    text-align: center;
+    color:#2c3e50;
+    margin-bottom: 20px;
+}
+.editmarks {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.editmarks h2{
+    margin-bottom: 20px;
+}
+.editmarks label{
+    margin-top: 10px;
+    display: block;
+}
+.sub{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border:1px solid #ccc;
+    border-radius: 5px;
+}
+.edbtn input{
+    background:#1150ff;
+    color:#fff;
+    padding:8px 18px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+.courses h2{
+    text-align: center;
+}
+.marklabel{
+    margin-bottom: 260px;
+}
+.aboutimage img{
+    width:1000px;
+}
+.aboutimage{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.abouttext h4{
+    font-size: 100px;
+    color: #040443;
+}
+p.aboutp {
+    font-size: 20px;
+    font-style: oblique;
+}
+ body.dashbord {
+  background-color: #00243e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .buttons button{
+  border-radius: 10px ;
+    width: 115px;
+    height: 61px;
+    cursor: pointer;
+ }
+ .admin{
+ background-image: url("../images/dashboard.jpg");
+    width: 654px;
+    height: 391px;
+    border-radius: 30px;
+}
+.buttons {
+   text-align: center;
+    display: flex;
+    gap: 5px;
+    padding: 164px 10px;
+} 
+ button.add-course {
+    background-color: #947af3;
+    border: none;
+    color: white;
+}
+button.course-list {
+    background-color: #78ee78;
+    border: none;
+    color: white;
+}
+button.add-marks {
+    background-color: #8fd0e6;
+    color: white;
+    border: none;
+}
+button.list-marks{
+   background-color: #f473adb0;
+    color: white;
+    border: none;  
+}
+button.edit-about{
+   background-color: #9f66d4b0;
+    color: white;
+    border: none;  
+}
+.admin h1{
+    text-align: center;
+    font-style: italic;
+     margin-bottom: 36px;
+     color: white;
+}
+.admin h4{
+   text-align: center;
+    font-style: oblique;
+       color: white;
+}
+.formabt {
+    background: #ffffff;
+    border-radius: 20px;
+    width: 849px;
+    height: 440px;
+    margin-bottom: 40px;
+    padding: 69px 62px;
+}
+.eapmain{
+    display: flex;
+    justify-content: center;
+}
+h1.eap {
+    text-align: center;
+    color: #0b2545;
+}
+input[type="submit"] {
+    background-color: #4848da;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 154px;
+    height: 33px;
+    cursor: pointer;
+}
