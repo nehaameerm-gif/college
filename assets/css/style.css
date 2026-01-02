@@ -21,10 +21,18 @@ html {
     text-decoration: none;
     color:#0b2545;
 }
-.logo h1{
-    width: 234px;
-    /* padding-left: 200px; */
+.logo {
+    display: flex;
+    height: 132px;
+}
+.logo h1 {
+    width: 128px;
+    padding-left: 9px;
     color: #0b2545;
+}
+.logo img{
+    max-width: 301px;
+    height: 133px;
 }
 header {
     background-color: white;
@@ -410,6 +418,10 @@ select{
 .marklabel{
     margin-bottom: 260px;
 }
+.marklabel h2{
+    text-align: center;
+     color: #040443;
+}
 .aboutimage img{
     width:1000px;
 }
@@ -494,20 +506,148 @@ button.edit-about{
     margin-bottom: 40px;
     padding: 69px 62px;
 }
+.eap{
+    text-align: center;
+    margin-top: 10px;
+    color:#2b2b2b;
+    font-size: 28px;
+    letter-spacing: .5px;
+}
 .eapmain{
     display: flex;
     justify-content: center;
 }
-h1.eap {
-    text-align: center;
-    color: #0b2545;
+.formabt{
+    width: 750px;
+    background: #ffffff;
+   padding-bottom: 132px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    margin-top: 20px;
 }
-input[type="submit"] {
-    background-color: #4848da;
+.formabt label{
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 5px;
+    display: block;
+    color:#333;
+}
+.formabt input[type="text"],
+.formabt textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    outline: none;
+    font-size: 14px;
+    background: #f8f8f8;
+    transition: .3s;
+}
+.formabt input:focus,
+.formabt textarea:focus{
+    border-color:#0056ff;
+    background:white;
+    box-shadow: 0 0 6px rgba(0,86,255,.4);
+}
+.formabt textarea{
+    resize: none;
+    height: 170px;
+}
+.eapimg img{
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    margin-top: 5px;
+}
+.formabt input[type="file"]{
+    margin-top: 6px;
+}
+.formabt input[type="submit"]{
+    background:#0561ff;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:7px;
+    margin-top: 10px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.formabt input[type="submit"]:hover{
+    background:#003b95;
+}
+.cttform input[type="submit"]{
+    background: #0561ff;
     color: white;
     border: none;
-    border-radius: 4px;
-    width: 154px;
-    height: 33px;
     cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cttform input[type="submit"]:hover{
+    background: #003b95;
+}
+.ctt {
+    width: 100%;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+    background-color: #f5f7ff;
+}
+.ctt h1{
+    font: size 32px;
+    margin-bottom: 10px;
+}
+.ctt p{
+    color: #555;
+}
+.subctt{
+    margin-top: 10px;
+    padding: 15px;
+    border-left:4px solid #003b95;
+}
+ul.cttlists{
+    list-style: none;
+}
+.subctt h3{
+     font-size: 20px;
+    margin-bottom: 10px;
+}
+.cttform{
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.cttform input,.cttform textarea{
+     width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: .3s;
+    background: #f8f8f8;
+    
+}
+.cttform input:focus,
+.cttform textarea:focus{
+    border-color: #0056ff;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(0,86,255,0.4);
+}
+.cttform textarea{
+    resize: none;
+    height: 80px;
+}
+.cttform form{
+    width: 500px;
+    padding: 8px;
+    border-radius: 5px;
+    outline: none;
+    padding: 22px;
 }

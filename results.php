@@ -21,7 +21,7 @@ include('connect.php');
 include('header.php');
   ?>
 <div class="marklabel">
-<h4>Marks List</h4>
+<h2>MARK LIST</h2>
 
 <form action=" " method="post">
     <label>Select Course</label>

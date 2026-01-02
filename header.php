@@ -1,9 +1,10 @@
  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+          <link rel="stylesheet" href="./assets/css/mediaquery.css">
 <header class="mainhead">
-        <div class="logo">
-            <!-- <img src="./image/logo.webp"> -->
+       <div class="logo">
+           <img src="./assets/images/logo.jpg">
             <h1>UNIVERSITY OF ABC</h1>
         </div>
         <div class="lists">

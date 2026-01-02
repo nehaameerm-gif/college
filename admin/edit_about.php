@@ -33,7 +33,7 @@ if (isset($_REQUEST['submit'])) {
 }
 ?>
 <html>
-    <h1 class="eap">Edit About Page</h1>
+    <h1 class="eap">EDIT ABOUT PAGE</h1>
      <div class="eapmain">
     <link rel="stylesheet" href="../assets/css/style.css">
     <div class="formabt">
@@ -42,20 +42,20 @@ if (isset($_REQUEST['submit'])) {
     <input type="text" value="<?php if($row){ echo $row['title'];}
     else { echo ""; } ?>" name="title">
     <br><br>
-    <label for="description">description</label>
+    <label for="description">Description</label>
     <textarea name="description" id="" cols="100" rows="10">
         <?php if($row) echo $row['description'];else echo ""; ?>
         </textarea>
 
     <br><br>
     <div class="eapimg">
-    <label for="image">image</label>
+    <label for="image">Image</label>
     <img <?php if($row) { ?>src="uploads/<?php echo $row['image']; ?>" <?php }
     else { ?> src="uploads/noimage.jpg" <?php }
     ?> width="100px" height="100px">
     <br><br>
-    <label for="image">change image</label>
-    <input type="file" name="image"><br><br>
+    <label for="image">Change Image</label>
+    <input type="file" name="Image"><br><br>
     <input type="submit" name="Save Changes" value="Save Changes">
 </div>
 </form>

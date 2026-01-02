@@ -1,0 +1,20 @@
+@media screen and (max-width: 480px) {
+    .headlists{
+        display: none;
+    }
+    .abt1 {
+    flex-direction: column;
+}
+.mainfoot {
+    flex-direction: column;
+}
+.footcommon{
+    border: none;
+
+}
+}
+@media screen and (max-width: 1024px) {
+    .headlists{
+   gap:121px;
+    }
+}

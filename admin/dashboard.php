@@ -31,9 +31,9 @@ $row=mysqli_fetch_assoc($result);
 
     <h4>Number Of Courses :<?php echo $row['COUNT(id)'];?></h4>
     <div class="buttons">
-    <a href="add_course.php"><button class="add-course"> <i class="fa-solid fa-plus"></i> Add Course</button></a><br><br>
-    <a href="course_list.php"><button class="course-list"><i class="fa-solid fa-list"></i>Course list</button></a><br><br>
-    <a href="add_marks.php"><button class="add-marks"><i class="fa-solid fa-check"></i>Add Marks</button></a><br><br>
+    <a href="add_course.php"><button class="add-course"> <i class="fa-solid fa-plus"></i> ADD COURSE</button></a><br><br>
+    <a href="course_list.php"><button class="course-list"><i class="fa-solid fa-list"></i>COURSE LIST</button></a><br><br>
+    <a href="add_marks.php"><button class="add-marks"><i class="fa-solid fa-check"></i>ADD MARKS</button></a><br><br>
       <a href="list_marks.php"><button class="list-marks"><i class="fa-solid fa-list-ul"></i>LIST MARKS</button></a><br><br>
        <a href="edit_about.php"><button class="edit-about"><i class="fa-solid fa-gear"></i>EDIT ABOUT</button></a>
      

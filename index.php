@@ -15,13 +15,13 @@
         rel="stylesheet">
     <link href="./assets/css/style.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+  <link rel="stylesheet" href="./assets/css/mediaquery.css">
 </head>
 
 <body>
     <header class="mainhead">
         <div class="logo">
-            <!-- <img src="./assets/images/logo.png"> -->
+           <img src="./assets/images/logo.jpg">
             <h1>UNIVERSITY OF ABC</h1>
         </div>
         <div class="lists">

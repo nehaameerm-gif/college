@@ -1,3 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+       <link href="./assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <?php
+    include 'header.php';
+    ?>
+<div class="ctt">
+    <div class="subctt">
+<h1 class="ctth1">Contact Us</h1>
+<p >Have any questions or want to work with us?<br>Feel free to send a message.We reply fast...</p>
+<h3>Contact information</h3>
+<ul class="cttlists"><li>Email:abc@gmail.com</li>
+<li>Phone:9075272887</li>
+<li>Address:500 Terry Francine Street San Francisco, CA 94158 Tel: 123-456-7890 info@mysite.com</li>
+</ul>
+</div>
+<div class="cttform">
+<form method="post">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email_address" placeholder="Email Address" required>
+    <input type="text" name="phone_number" placeholder="Phone Number" required>
+    <textarea name="description" placeholder="Your Message" required></textarea>
+    <input type="submit" name="submit" value="Send Message">
+</form>
+</div>
+</div>
+</body>
 <?php
 include('connect.php');
 
@@ -18,34 +50,8 @@ if (isset($_POST['submit'])) {
     }
 }
 ?>
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Contact Us</title>
-       <link href="./assets/css/style.css" rel="stylesheet">
-</head>
-<body>
-    <?php
-    include 'header.php';
-    ?>
-<div class="ctt">
-<h1 class="ctth1">Contact Us</h1>
-<p class="cttp">Have any questions or want to work with us?<br>Feel free to send a message.We reply fast...</p>
-<h3 class="ctth3">Contact information</h3>
-<ul class="cttlists"><li>Email:abc@gmail.com</li>
-<li>Phone:9075272887</li>
-<li>Address:500 Terry Francine Street San Francisco, CA 94158 Tel: 123-456-7890 info@mysite.com</li>
-</ul>
-<form method="post">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email_address" placeholder="Email Address" required>
-    <input type="text" name="phone_number" placeholder="Phone Number" required>
-    <textarea name="description" placeholder="Your Message" required></textarea>
-    <input type="submit" name="submit" value="Send Message">
-</form>
-</div>
-</body>
 <?php
     include 'footer.php';
     ?>
 </html>
+
