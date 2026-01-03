@@ -8,7 +8,7 @@
     include 'header.php';
     ?>
     <div class="courses">
-    <h2>Courses</h2>
+    <h2>COURSES</h2>
     <table>
         <thead>
             <tr>
